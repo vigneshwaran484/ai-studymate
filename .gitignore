@@ -1,0 +1,11 @@
+# secrets
+.env
+
+# virtual environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+
+# uploaded study material and local data
+data/
+*.db
