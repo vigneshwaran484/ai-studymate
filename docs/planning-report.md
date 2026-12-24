@@ -41,7 +41,8 @@ flowchart TD
     DB -->|weak topics| UI
 ```
 
-Only the interface and PDF extraction are built so far. The rest is planned.
+The interface and PDF extraction are built. The interface shows placeholder answers,
+summaries and quizzes until the remaining parts are connected.
 
 ### Implementation steps
 

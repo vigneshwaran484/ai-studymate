@@ -5,15 +5,20 @@ each answer came from. Built for the DevNest Gen AI internship.
 
 ## Status
 
-Working now (week 1):
+Working now:
 
-- Upload a PDF in a Streamlit page
-- Extract its text page by page with PyMuPDF, keeping page numbers
+- Upload and process a PDF, with its text extracted page by page (PyMuPDF)
 - Warnings for pages with no text, and errors for damaged or locked PDFs
+- Streamlit interface: sidebar, Chat Q&A, Summary, Quiz and Progress tabs
+- Quiz marking, with scores added to the progress tab until the page is reloaded
 - A script that checks the Groq API key
 
-Planned: chunking, embeddings, document Q&A with citations, summaries, quizzes,
-flashcards and progress tracking. See the
+Placeholder for now: chat answers and their source pages, summaries, quiz
+questions and starting progress scores. They come from `sample_data.py`, not from
+the uploaded PDF.
+
+Planned: chunking, embeddings, retrieval, real AI answers with citations,
+flashcards and saved progress. See the
 [planning report and architecture diagram](docs/planning-report.md).
 
 ## Setup
@@ -32,7 +37,7 @@ Git ignores `.env`, so the key is not uploaded.
 
 ```bash
 python test_llm.py        # does the AI reply?
-streamlit run app.py      # open the upload page
+streamlit run app.py      # open the app
 python -m pytest tests    # run the tests
 ```
 
@@ -40,8 +45,10 @@ python -m pytest tests    # run the tests
 
 | File | Purpose |
 | --- | --- |
-| `app.py` | Streamlit upload page |
+| `app.py` | Streamlit interface |
+| `quiz.py` | Quiz marking and weak topic calculation |
+| `sample_data.py` | Placeholder content for the interface |
 | `pdf_extractor.py` | PDF text extraction with page numbers |
 | `test_llm.py` | Groq API key check |
-| `tests/` | Tests for the extractor |
+| `tests/` | Tests for the extractor, quiz and interface |
 | `docs/planning-report.md` | Plan and architecture diagram |
