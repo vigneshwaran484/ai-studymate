@@ -41,8 +41,9 @@ flowchart TD
     DB -->|weak topics| UI
 ```
 
-The interface and PDF extraction are built. The interface shows placeholder answers,
-summaries and quizzes until the remaining parts are connected.
+The interface, PDF extraction, chunking, embeddings and ChromaDB storage are built.
+The interface shows placeholder answers, summaries and quizzes until retrieval and
+the LLM are connected to it.
 
 ### Implementation steps
 

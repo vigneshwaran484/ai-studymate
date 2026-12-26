@@ -1,0 +1,128 @@
+# AI StudyMate dual light/dark theme
+# Clean scholarly indigo accent, Instrument Sans + JetBrains Mono, soft cards,
+# and color-vision-friendly chart palettes. Settings appearance toggle stays on.
+
+[theme]
+font = "'Instrument Sans':https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap"
+headingFont = "'Instrument Sans':https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500..700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "0.875rem"
+headingFontSizes = ["30px", "22px", "18px", "15px", "14px", "12px"]
+headingFontWeights = [650, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.85rem"
+metricValueFontWeight = 650
+baseRadius = "0.75rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+
+[theme.sidebar]
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+
+[theme.light]
+primaryColor = "#3B4CCA"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6FB"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#18181B"
+linkColor = "#3730A3"
+borderColor = "#E2E8F0"
+codeTextColor = "#334155"
+blueColor = "#0284C7"
+greenColor = "#15803D"
+yellowColor = "#A16207"
+orangeColor = "#C2410C"
+redColor = "#B91C1C"
+violetColor = "#6D28D9"
+grayColor = "#64748B"
+chartCategoricalColors = [
+    "#3B4CCA",
+    "#0F766E",
+    "#C2410C",
+    "#0284C7",
+    "#6D28D9",
+    "#A16207",
+    "#BE185D",
+    "#475569",
+]
+chartSequentialColors = [
+    "#EEF0FF",
+    "#DCE1FF",
+    "#C0C9FE",
+    "#9FAEFB",
+    "#7E91F3",
+    "#5E73E8",
+    "#4A5CD8",
+    "#3B4CCA",
+    "#2F3DA8",
+    "#242F82",
+]
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F4F6FB"
+dataframeHeaderTextColor = "#334155"
+
+[theme.dark]
+primaryColor = "#4F46E5"
+backgroundColor = "#0F1117"
+secondaryBackgroundColor = "#181B24"
+codeBackgroundColor = "#1E2230"
+textColor = "#F1F5F9"
+linkColor = "#A5B4FC"
+borderColor = "#2A2F3E"
+codeTextColor = "#CBD5E1"
+blueColor = "#38BDF8"
+greenColor = "#4ADE80"
+yellowColor = "#FACC15"
+orangeColor = "#FB923C"
+redColor = "#F87171"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+chartCategoricalColors = [
+    "#818CF8",
+    "#2DD4BF",
+    "#FB923C",
+    "#38BDF8",
+    "#C084FC",
+    "#FACC15",
+    "#F472B6",
+    "#94A3B8",
+]
+chartSequentialColors = [
+    "#191D36",
+    "#22284A",
+    "#2D3562",
+    "#39437D",
+    "#46529A",
+    "#5463B8",
+    "#6674D1",
+    "#818CF8",
+    "#A5B4FC",
+    "#C7D2FE",
+]
+dataframeBorderColor = "#2A2F3E"
+dataframeHeaderBackgroundColor = "#151822"
+dataframeHeaderTextColor = "#CBD5E1"
+
+[theme.light.sidebar]
+backgroundColor = "#F8F9FC"
+secondaryBackgroundColor = "#EEF1F8"
+codeBackgroundColor = "#E2E8F0"
+textColor = "#18181B"
+borderColor = "#E2E8F0"
+primaryColor = "#3B4CCA"
+linkColor = "#3730A3"
+
+[theme.dark.sidebar]
+backgroundColor = "#13161F"
+secondaryBackgroundColor = "#1C202E"
+codeBackgroundColor = "#232838"
+textColor = "#F1F5F9"
+borderColor = "#2A2F3E"
+primaryColor = "#4F46E5"
+linkColor = "#A5B4FC"
